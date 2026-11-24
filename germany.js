@@ -158,7 +158,7 @@
   </section>
 </div>
 <footer class="wrap foot">
-  <h2>How this is counted</h2>
+  <h2>How this is counted${DOT}</h2>
   <div>
     <ul>
       <li>Shares are of valid votes: in state elections the vote that decides the seats (the second vote where there are two; Bavaria: first and second votes together; Hamburg from 2008 and Bremen from 2011: all five votes), in federal elections the second vote (1949: the only vote).</li>
