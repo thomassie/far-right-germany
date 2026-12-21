@@ -1,4 +1,4 @@
-/* Europe's Divides, The Far Right in Germany: styles, all scoped under .dfr so they cannot touch the
+/* German Democracy Lab, The Far Right in Germany: styles, all scoped under .dfr so they cannot touch the
    host page. The base (layout, type, switches, tooltip, table, footer) is the same as People vs
    Parliament's pvp.css; colours come from the host's tokens (--paper, --ink, --muted, --rule, --red,
    --blue, --link), so the page follows the host's light and dark themes; theme.css defines them for

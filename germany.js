@@ -1,4 +1,4 @@
-/* Europe's Divides: The Far Right in Germany (D3 v7), drawn into one element:
+/* German Democracy Lab: The Far Right in Germany (D3 v7), drawn into one element:
 
      <div id="far-right-germany" data-base="https://<data host>/"></div>
 
@@ -28,7 +28,7 @@
 </defs></svg>
 <div class="masthead wrap">
   <div class="masthead__text">
-    <p class="eyebrow">Europe&rsquo;s Divides</p>
+    <p class="eyebrow">German Democracy Lab</p>
     <h1>The Far Right in Germany${DOT}</h1>
     <p class="lede">Every state and federal election since 1946: how far-right parties rose, fell and rose again.</p>
   </div>
